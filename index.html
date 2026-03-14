@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SaiChand | Web Designer</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#000;
+border-bottom:1px solid gold;
+z-index:1000;
+}
+
+header h2{
+color:gold;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+}
+
+nav a:hover{
+color:gold;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+color:gold;
+}
+
+.typing{
+font-size:22px;
+margin-top:15px;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 30px;
+background:gold;
+color:black;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:bold;
+}
+
+section{
+padding:100px 10%;
+}
+
+section h2{
+text-align:center;
+color:gold;
+margin-bottom:50px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+border:1px solid gold;
+padding:20px;
+text-align:center;
+border-radius:10px;
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project{
+border:1px solid gold;
+border-radius:10px;
+overflow:hidden;
+}
+
+.project img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.project p{
+padding:15px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.service{
+border:1px solid gold;
+padding:25px;
+text-align:center;
+border-radius:10px;
+}
+
+.pricing{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+text-align:center;
+}
+
+.price-card{
+border:1px solid gold;
+padding:30px;
+border-radius:10px;
+}
+
+.price-card h3{
+color:gold;
+}
+
+.testimonial{
+text-align:center;
+max-width:700px;
+margin:auto;
+font-style:italic;
+}
+
+.contact{
+text-align:center;
+line-height:2;
+}
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:gold;
+color:black;
+padding:15px 20px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:20px;
+border-top:1px solid gold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h2>SaiChand</h2>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>Web Designer</h1>
+
+<div class="typing" id="typing"></div>
+
+<button class="btn">Hire Me</button>
+
+</div>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p style="text-align:center;max-width:700px;margin:auto;">
+Hi, I'm Sai Chand, a passionate Website Designer with experience at Genpact
+and Tech Mahindra. I create modern, fast and responsive websites that help
+businesses grow online.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">UI/UX Design</div>
+<div class="skill">WordPress</div>
+<div class="skill">Figma</div>
+<div class="skill">Selenium</div>
+
+</div>
+
+</section>
+
+<section id="portfolio">
+
+<h2>Portfolio</h2>
+
+<div class="portfolio">
+
+<div class="project">
+<img src="https://picsum.photos/400/300?1">
+<p>Restaurant Website</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/400/300?2">
+<p>Gym Website</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/400/300?3">
+<p>Business Website</p>
+</div>
+
+<div class="project">
+<img src="https://picsum.photos/400/300?4">
+<p>Photographer Portfolio</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2>Services</h2>
+
+<div class="services">
+
+<div class="service">Website Design</div>
+<div class="service">Business Websites</div>
+<div class="service">Portfolio Websites</div>
+<div class="service">Landing Pages</div>
+<div class="service">Website Redesign</div>
+
+</div>
+
+</section>
+
+<section id="pricing">
+
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price-card">
+<h3>Basic</h3>
+<p>₹10,000</p>
+<p>Business Website</p>
+<p>Responsive Design</p>
+</div>
+
+<div class="price-card">
+<h3>Standard</h3>
+<p>₹20,000</p>
+<p>5 Pages Website</p>
+<p>Modern UI Design</p>
+</div>
+
+<div class="price-card">
+<h3>Premium</h3>
+<p>₹40,000</p>
+<p>Advanced Website</p>
+<p>SEO + Performance</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Testimonials</h2>
+
+<div class="testimonial">
+
+<p>"Sai Chand created an amazing website for my business.
+Very professional and delivered on time."</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>Email: lakavathsaichand@gmail.com</p>
+<p>Instagram: saichand_haanji</p>
+<p>WhatsApp: 9100964401</p>
+<p>Location: Hyderabad</p>
+
+</div>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/919100964401">
+Chat on WhatsApp
+</a>
+
+<footer>
+
+<p>© 2026 Sai Chand | Web Designer</p>
+
+</footer>
+
+<script>
+
+const text="I Design Fast & Responsive Websites and Help Businesses Grow Online";
+let i=0;
+
+function typing(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typing,50);
+}
+}
+
+typing();
+
+</script>
+
+</body>
+</html>
